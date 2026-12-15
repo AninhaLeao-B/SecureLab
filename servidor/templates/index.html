@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureLab | Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>SecureLab</h1>
+        <p>Laboratório de Segurança da Informação</p>
+    </header>
+
+    <main>
+        <section class="login-container">
+
+            <h2>Acesso ao laboratório</h2>
+
+            <p class="login-description">
+                Entre com suas credenciais para acessar o ambiente experimental.
+            </p>
+            {% if erro %}
+                <p class="login-error">{{ erro }}</p>
+            {% endif %}
+
+            <form method="POST">
+                <div class="form-group">
+                    <label for="usuario">Usuário</label>
+                    <input
+                        type="text"
+                        id="usuario"
+                        name="username"
+                        placeholder="Digite seu usuário"
+                        autocomplete="username"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="senha">Senha</label>
+                    <input
+                        type="password"
+                        id="senha"
+                        name="password"
+                        placeholder="Digite sua senha"
+                        autocomplete="current-password"
+                        required
+                    >
+                </div>
+
+                <button type="submit">Entrar</button>
+            </form>
+
+            <p class="login-note">
+                Ambiente acadêmico fictício para experimentos controlados.
+            </p>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>SecureLab - Projeto acadêmico</p>
+    </footer>
+
+</body>
+</html>

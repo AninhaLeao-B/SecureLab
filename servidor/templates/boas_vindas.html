@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureLab | Boas-vindas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>SecureLab</h1>
+        <p>Laboratório de Segurança da Informação</p>
+    </header>
+
+    <main class="welcome-main">
+        <section class="welcome-container">
+
+            <div class="welcome-icon">
+                <span>✓</span>
+            </div>
+
+            <h2>Bem-vindo ao SecureLab!</h2>
+
+            <p>
+                Seu acesso ao laboratório foi realizado com sucesso.
+            </p>
+
+            <p>
+                Este é um ambiente acadêmico dedicado ao estudo
+                da segurança de autenticação por meio de experimentos
+                controlados.
+            </p>
+
+            <form action="{{ url_for('sair') }}" method="POST">
+                <button type="submit" class="logout-button">
+                    Sair
+                </button>
+            </form>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>SecureLab - Projeto acadêmico</p>
+    </footer>
+
+</body>
+</html>

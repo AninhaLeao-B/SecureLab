@@ -1,0 +1,25 @@
+# Arquivos com segredos e configurações locais
+.env
+.env.*
+!.env.example
+
+# Ambiente virtual Python
+.venv/
+
+# Cache e arquivos temporários do Python
+__pycache__/
+*.py[cod]
+
+# Banco de dados local
+*.db
+*.sqlite3
+
+# Configurações locais do editor
+.vscode/
+
+# Configurações locais de IDE e ferramentas
+.idea/
+.kilo/
+
+# Resultados locais das simulações
+cliente/resultados/*.json
